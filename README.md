@@ -52,7 +52,21 @@ The application is online: <https://novicetrade.app/>
 
 ## Screenshots
 
-Anonymised screenshots are in the [`screenshots/`](screenshots/) folder.
+Captures of the live app, with example figures (French, English, Hebrew right-to-left, and mobile):
+
+| Buy plan (FR) | Sell plan (FR) |
+|---|---|
+| ![Buy plan](screenshots/01-plan-achat-fr.png) | ![Sell plan](screenshots/02-plan-vente-fr.png) |
+
+| Hebrew (RTL) | English |
+|---|---|
+| ![Hebrew](screenshots/01-plan-achat-he.png) | ![English](screenshots/01-plan-achat-en.png) |
+
+| Beginner's guide | Mobile (Hebrew) |
+|---|---|
+| ![Guide](screenshots/03-guide-fr.png) | ![Mobile](screenshots/04-mobile-he.png) |
+
+All screenshots are in the [`screenshots/`](screenshots/) folder.
 
 ## Private repository – demo on request
 
